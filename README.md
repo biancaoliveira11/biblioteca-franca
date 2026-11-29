@@ -233,7 +233,6 @@ O script de criação do banco de dados está disponível no link abaixo:
 ![Verificação dos triggers](prints/verificacao-triggers.png)
 
 
-Em desenvolvimento.
 
 ## 5. Dados
 
