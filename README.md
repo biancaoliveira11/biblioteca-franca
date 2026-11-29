@@ -292,7 +292,60 @@ A consulta confirmou a existência de empréstimos devolvidos, dentro do prazo, 
 
 ## 6. CRUD
 
-Em desenvolvimento.
+## 6. CRUD
+
+As operações CRUD foram implementadas e testadas no
+PostgreSQL, por meio do SQL Editor do Supabase.
+
+Para demonstrar as quatro operações, foi utilizada
+a tabela `telefone_leitor`, simulando o cadastro,
+a consulta, a atualização e a exclusão de um
+telefone adicional de um leitor.
+
+### 6.1. Create (INSERT)
+
+Foi cadastrado um novo telefone para o leitor
+de ID 1, gerando o registro de ID 501.
+
+![Operação Create](prints/crud-create.png)
+
+### 6.2. Read (SELECT)
+
+Foi realizada uma consulta para localizar e
+visualizar o telefone cadastrado.
+
+![Operação Read](prints/crud-read.png)
+
+### 6.3. Update (UPDATE)
+
+O número de telefone do registro 501 foi
+atualizado de (00) 00000-9999 para
+(00) 00000-8888.
+
+![Operação Update](prints/crud-update.png)
+
+### 6.4. Delete (DELETE)
+
+O telefone adicional utilizado durante o teste
+foi excluído do banco de dados.
+
+![Operação Delete](prints/crud-delete.png)
+
+### 6.5. Verificação após a exclusão
+
+Após a exclusão, foi realizada uma consulta
+para confirmar que o registro 501 não existia
+mais na tabela.
+
+O resultado confirmou que a tabela permaneceu
+com 500 registros, atendendo à quantidade
+mínima exigida pelo projeto.
+
+![Verificação da exclusão](prints/crud-verificacao-exclusao.png)
+
+### Script SQL
+
+[Script completo das operações CRUD](scripts/03_crud.sql)
 
 ## 7. Relatórios
 
