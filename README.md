@@ -158,6 +158,8 @@ O modelo é composto por oito tabelas: autor, livro, exemplar, leitor, carteirin
 
 A tabela livro_autor foi criada para representar o relacionamento muitos-para-muitos entre livros e autores, enquanto a tabela telefone_leitor foi criada para armazenar os múltiplos telefones dos leitores.
 
+![Modelo Lógico da Biblioteca](diagramas/modelo-logico-biblioteca.drawio(02).png)
+
 
 
 Em desenvolvimento.
