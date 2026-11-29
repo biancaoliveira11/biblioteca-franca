@@ -276,6 +276,19 @@ Todos os dados utilizados são fictícios e destinados exclusivamente a fins aca
 
 [Script de inserção e verificação dos dados](scripts/02_insercao_dados.sql)
 
+### Evidências da inserção dos dados
+
+#### Verificação da quantidade de registros
+
+A consulta realizada no Supabase confirmou a existência de 500 registros em cada uma das oito tabelas, totalizando 4.000 registros.
+
+![Verificação da quantidade de registros](prints/verificacao-quantidade-registros.png)
+
+#### Verificação da situação dos empréstimos
+
+A consulta confirmou a existência de empréstimos devolvidos, dentro do prazo, atrasados e renovados, permitindo simular diferentes situações do cotidiano da biblioteca.
+
+![Verificação da situação dos empréstimos](prints/verificacao-situacao-emprestimos.png)
 
 ## 6. CRUD
 
