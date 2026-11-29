@@ -162,9 +162,76 @@ A tabela livro_autor foi criada para representar o relacionamento muitos-para-mu
 
 
 
-Em desenvolvimento.
-
 ## 4. Modelagem Física
+
+A implementação do banco de dados foi realizada utilizando o PostgreSQL, por meio da plataforma Supabase.
+
+O banco de dados é composto por oito tabelas:
+
+- autor
+- livro
+- leitor
+- exemplar
+- carteirinha
+- emprestimo
+- livro_autor
+- telefone_leitor
+
+### 4.1. Implementação
+
+Foram implementados os seguintes recursos:
+
+- Chaves primárias (PRIMARY KEY);
+- Chaves estrangeiras (FOREIGN KEY);
+- Restrições de unicidade (UNIQUE);
+- Restrições de validação (CHECK);
+- Identificadores automáticos (IDENTITY);
+- Índice único parcial;
+- Funções em PL/pgSQL;
+- Triggers;
+- Segurança em nível de linha (RLS).
+
+### 4.2. Regras de negócio implementadas
+
+- Limite de dois empréstimos ativos por leitor;
+- Bloqueio de novos empréstimos para leitores com empréstimos atrasados;
+- Prazo de devolução de 30 dias;
+- Uma renovação de 15 dias por empréstimo;
+- Validade da carteirinha de dois anos;
+- Impedimento de empréstimos simultâneos do mesmo exemplar;
+- Impedimento de empréstimos simultâneos de exemplares do mesmo livro para um leitor;
+- CPF único por leitor;
+- Uma carteirinha por leitor;
+- Data de devolução igual ou posterior à data do empréstimo.
+
+### 4.3. Script SQL
+
+O script de criação do banco de dados está disponível no link abaixo:
+
+[Script da Modelagem Física](scripts/01_modelagem_fisica.sql)
+
+### 4.4. Evidências da implementação
+
+#### Estrutura do banco de dados no Supabase
+
+![Estrutura do banco](prints/estrutura-banco-supabase.png)
+
+#### Verificação das tabelas
+
+![Verificação das tabelas](prints/verificacao-tabelas.png)
+
+#### Verificação das chaves
+
+![Verificação das chaves](prints/verificacao-chaves.png)
+
+#### Verificação das restrições
+
+![Verificação das restrições](prints/verificacao-restricoes.png)
+
+#### Verificação dos triggers
+
+![Verificação dos triggers](prints/verificacao-triggers.png)
+
 
 Em desenvolvimento.
 
