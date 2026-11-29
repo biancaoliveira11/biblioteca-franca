@@ -236,7 +236,46 @@ O script de criação do banco de dados está disponível no link abaixo:
 
 ## 5. Dados
 
-Em desenvolvimento.
+## 5. Dados
+
+Para realizar os testes e simular o funcionamento da biblioteca municipal, foram inseridos dados fictícios no banco de dados utilizando comandos SQL e a função `generate_series()` do PostgreSQL.
+
+Foram inseridos 500 registros em cada uma das oito tabelas, totalizando 4.000 registros.
+
+### Quantidade de registros por tabela
+
+| Tabela | Quantidade |
+|---|---:|
+| autor | 500 |
+| livro | 500 |
+| leitor | 500 |
+| exemplar | 500 |
+| carteirinha | 500 |
+| emprestimo | 500 |
+| livro_autor | 500 |
+| telefone_leitor | 500 |
+| **Total** | **4.000** |
+
+### Situação dos empréstimos
+
+Para simular diferentes situações do cotidiano da biblioteca, foram gerados empréstimos devolvidos, ativos, atrasados e renovados.
+
+| Situação | Quantidade |
+|---|---:|
+| Total de empréstimos | 500 |
+| Devolvidos | 334 |
+| Dentro do prazo | 137 |
+| Atrasados | 29 |
+| Renovados | 19 |
+
+Os empréstimos renovados fazem parte do total de empréstimos, não sendo registros adicionais.
+
+Todos os dados utilizados são fictícios e destinados exclusivamente a fins acadêmicos.
+
+### Script SQL
+
+[Script de inserção e verificação dos dados](scripts/02_insercao_dados.sql)
+
 
 ## 6. CRUD
 
