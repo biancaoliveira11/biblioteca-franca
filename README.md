@@ -152,6 +152,14 @@ Em desenvolvimento.
 
 ## 3. Modelagem Lógica
 
+O modelo lógico foi desenvolvido a partir do modelo conceitual, transformando as entidades em tabelas relacionais, com a definição dos atributos, tipos de dados, chaves primárias, chaves estrangeiras e cardinalidades.
+
+O modelo é composto por oito tabelas: autor, livro, exemplar, leitor, carteirinha, emprestimo, livro_autor e telefone_leitor.
+
+A tabela livro_autor foi criada para representar o relacionamento muitos-para-muitos entre livros e autores, enquanto a tabela telefone_leitor foi criada para armazenar os múltiplos telefones dos leitores.
+
+
+
 Em desenvolvimento.
 
 ## 4. Modelagem Física
