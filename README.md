@@ -148,8 +148,6 @@ derivados e identificadores, além dos relacionamentos
 
 ![Modelo Conceitual](diagramas/modelo-conceitual-biblioteca.drawio%20%282%29.png)
 
-Em desenvolvimento.
-
 ## 3. Modelagem Lógica
 
 O modelo lógico foi desenvolvido a partir do modelo conceitual, transformando as entidades em tabelas relacionais, com a definição dos atributos, tipos de dados, chaves primárias, chaves estrangeiras e cardinalidades.
