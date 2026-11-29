@@ -236,8 +236,6 @@ O script de criação do banco de dados está disponível no link abaixo:
 
 ## 5. Dados
 
-## 5. Dados
-
 Para realizar os testes e simular o funcionamento da biblioteca municipal, foram inseridos dados fictícios no banco de dados utilizando comandos SQL e a função `generate_series()` do PostgreSQL.
 
 Foram inseridos 500 registros em cada uma das oito tabelas, totalizando 4.000 registros.
@@ -290,7 +288,6 @@ A consulta confirmou a existência de empréstimos devolvidos, dentro do prazo, 
 
 ![Verificação da situação dos empréstimos](prints/verificacao-situacao-emprestimos.png)
 
-## 6. CRUD
 
 ## 6. CRUD
 
@@ -349,4 +346,82 @@ mínima exigida pelo projeto.
 
 ## 7. Relatórios
 
-Em desenvolvimento.
+Foram desenvolvidos dez relatórios utilizando consultas SQL no PostgreSQL, executadas no ambiente Supabase.
+
+As consultas utilizam comandos SELECT, WHERE, ORDER BY e JOIN, além de funções de agregação, como COUNT, GROUP BY e FILTER, quando necessário.
+
+O objetivo dos relatórios é auxiliar os bibliotecários na tomada de decisões, no gerenciamento do acervo e no acompanhamento dos empréstimos e leitores.
+
+### 7.1. Catálogo de livros e autores
+
+Apresenta os livros cadastrados, seus respectivos autores, gêneros e anos de publicação, organizados por título.
+
+![Relatório 01](prints/relatorio-01-catalogo-livros-autores.png)
+
+### 7.2. Livros disponíveis
+
+Apresenta os exemplares disponíveis para empréstimo, incluindo título, gênero, estante e prateleira, facilitando sua localização no acervo.
+
+![Relatório 02](prints/relatorio-02-livros-disponiveis.png)
+
+### 7.3. Empréstimos atrasados
+
+Identifica os empréstimos que ultrapassaram o prazo de devolução, apresentando o leitor, o livro, as datas e a quantidade de dias de atraso.
+
+Na execução realizada, foram identificados 29 empréstimos atrasados.
+
+![Relatório 03](prints/relatorio-03-emprestimos-atrasados.png)
+
+### 7.4. Empréstimos dentro do prazo
+
+Apresenta os empréstimos ativos que ainda estão dentro do prazo de devolução, informando a quantidade de dias restantes.
+
+![Relatório 04](prints/relatorio-04-emprestimos-dentro-do-prazo.png)
+
+### 7.5. Empréstimos renovados
+
+Identifica os empréstimos que receberam uma renovação de 15 dias, totalizando um prazo de 45 dias.
+
+Na execução realizada, foram identificados 19 empréstimos renovados.
+
+![Relatório 05](prints/relatorio-05-emprestimos-renovados.png)
+
+### 7.6. Empréstimos devolvidos
+
+Apresenta o histórico dos empréstimos finalizados, incluindo a data efetiva de devolução e a quantidade de dias de utilização do exemplar.
+
+![Relatório 06](prints/relatorio-06-emprestimos-devolvidos.png)
+
+### 7.7. Quantidade de exemplares por livro
+
+Apresenta a quantidade total de exemplares cadastrados para cada livro e a quantidade disponível para empréstimo.
+
+Esse relatório auxilia no controle do acervo e na identificação da disponibilidade dos títulos.
+
+![Relatório 07](prints/relatorio-07-quantidade-exemplares.png)
+
+### 7.8. Carteirinhas válidas
+
+Apresenta as carteirinhas que ainda estão dentro do período de validade, incluindo os dados do leitor, as datas de emissão e vencimento e a quantidade de dias restantes.
+
+![Relatório 08](prints/relatorio-08-carteirinhas-validas.png)
+
+### 7.9. Empréstimos por gênero
+
+Apresenta a quantidade de empréstimos agrupados por gênero literário, permitindo analisar a distribuição dos empréstimos entre os diferentes gêneros.
+
+![Relatório 09](prints/relatorio-09-emprestimos-por-genero.png)
+
+### 7.10. Leitores com empréstimos ativos
+
+Apresenta os leitores que possuem empréstimos ativos, a quantidade de empréstimos em aberto e as vagas restantes em relação ao limite de dois empréstimos simultâneos.
+
+A existência de vagas não elimina as demais restrições de empréstimo, como o bloqueio por atraso.
+
+![Relatório 10](prints/relatorio-10-leitores-emprestimos-ativos.png)
+
+### Script SQL dos relatórios
+
+O arquivo abaixo contém as dez consultas SQL utilizadas para a geração dos relatórios.
+
+[Acessar o script SQL dos relatórios](scripts/04_relatorios.sql)
